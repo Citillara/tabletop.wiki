@@ -63,26 +63,26 @@ Uniquely, Silvara and Dathrius are the sole entities permitted to teleport in an
 
 **Notes in french**
 
-1 Cuivre (Copper)
-2 Cuivre
-3 Fer (Iron)
-4 Fer
-5 Bronze (Bronze)
-6 Bronze
-7 Argent (Silver)
-8 Argent
-9 Électrum (Electrum)
-10 Électrum
-11 Or (Gold)
-12 Or
-13 Platine (Platinum)
-14 Platine
-15 Mithril (Mithril)
-16 Mithril
-17 Orichalque (Orichalcum)
-18 Orichalque
-19 Orichalque
-20 Adamantite (Adamantite)
+- 1 Cuivre (Copper)
+- 2 Cuivre
+- 3 Fer (Iron)
+- 4 Fer
+- 5 Bronze (Bronze)
+- 6 Bronze
+- 7 Argent (Silver)
+- 8 Argent
+- 9 Électrum (Electrum)
+- 10 Électrum
+- 11 Or (Gold)
+- 12 Or
+- 13 Platine (Platinum)
+- 14 Platine
+- 15 Mithril (Mithril)
+- 16 Mithril
+- 17 Orichalque (Orichalcum)
+- 18 Orichalque
+- 19 Orichalque
+- 20 Adamantite (Adamantite)
 
 
 La guilde a été établite par un ancien groupe d'aventuriers, "L'épine d'argent" (ou Silverthorn dans sa version originale) après une trentaine d'années d'aventures ensembles. Elle a été établite à l'initiative du "chef" du groupe Citillara dans le but d'avoir une réelle force dans les Royaumes Oubliés qui oeuvrerait pour le bien être de la population.
