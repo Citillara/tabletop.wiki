@@ -58,3 +58,47 @@ A village near Saphiria's entrance acts as the region's primary trading hub and 
 While the Guild maintains stringent privacy standards, communication stones offer members a way to send emergency signals. If injuries occur, a small hospital and a dedicated priest of Illmater provide medical care.
 
 Uniquely, Silvara and Dathrius are the sole entities permitted to teleport in and out of the region, a restriction imposed by the powerful wards created by Silvara.
+
+---
+
+**Notes in french**
+
+1 Cuivre (Copper)
+2 Cuivre
+3 Fer (Iron)
+4 Fer
+5 Bronze (Bronze)
+6 Bronze
+7 Argent (Silver)
+8 Argent
+9 Électrum (Electrum)
+10 Électrum
+11 Or (Gold)
+12 Or
+13 Platine (Platinum)
+14 Platine
+15 Mithril (Mithril)
+16 Mithril
+17 Orichalque (Orichalcum)
+18 Orichalque
+19 Orichalque
+20 Adamantite (Adamantite)
+
+
+La guilde a été établite par un ancien groupe d'aventuriers, "L'épine d'argent" (ou Silverthorn dans sa version originale) après une trentaine d'années d'aventures ensembles. Elle a été établite à l'initiative du "chef" du groupe Citillara dans le but d'avoir une réelle force dans les Royaumes Oubliés qui oeuvrerait pour le bien être de la population.
+
+Initialement la Guilde (fondée il ya 90 ans avant la periode où l'on va jouer) était juste connue sous le nom de la Guilde des Aventuriers.
+La guilde est fondée sur les principes suivants : 
+Aider la population et les démunis
+Non-interférence en général dans les affaires d'état
+Respect de la loi locale
+Entreaide entre membres
+
+La guilde a un alignement Neutre Bon en ce qui conerne les règles. Par principe, la guilde n'utilise pas de sorts de détection du mal ou du chaos dans le but de laisser une chance à ceux qui veulent choisir une vie différente de celle qu'ils ont eu avant.
+La guilde fonctionne sur un système de requêtes (i.e quêtes) où la demande est évaluée et le prix (minimum) du service géré par les gestionnaires de la guilde. 
+Après une dizaine d'années, la guilde a également créée une section exclusive pour les mercenaires tant que les contarts ne violent pas une certaine éthique
+Au cours du temps, la guilde des explorateur a aussi été absorbée par la Guilde des Aventuriers car celle-ci était toujours sous-financée à l'extrême et attirait peu de monde. 
+Le nom officiel de la Guilde est la Guilde des Aventuriers, Mercenaires et Explorateurs.
+La guilde est divisée en branches présentes dans plusieurs villes/pays. Chaque branche est dirigé par un Maitre de Guilde qui possède une très large latitude de décision sur le management de la guilde et l'acceptation ou non de certaines quêtes. Tous les 2 ans, un système de conseil tournant se réunit dans le village de Porte-du-Val situé dans le sud des Montagnes du Couchant, à l'entrée d'un gigantesque val dont la juridiction est celle de la guilde (accordée par le roi de Cormyr après beaucoup de services rendu). Dans cette vallée se situe également un centre d'entraiement pour les nouvelles recrues (avec une vielle ruine convertie en donjon d'entrainement). La guilde est présidée par le Grand Maitre de la Guild (Great Guild Master) qui est toujours la fondatrice à ce jour.
+
+Au niveau des finances, certaines branches sont stables voir bénéficiaires, d'autres ne le sont pas. Certaines quêtes jugées importantes par les maitres de guilde et dont le demandeur n'a pas assé d'argent sont subventionnées par la guilde elle même.
